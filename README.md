@@ -8,12 +8,14 @@ Cybersecurity graduate pursuing a cybersecurity role
 - Current Featured Project: [Python Authentication Log Analyzer](https://github.com/shaun-mcc/python-authentication-log-analyzer)
 - Based in Omaha, NE · Open to remote work & relocation
   
-- I’m currently learning: JavaScript with node.js
+- I’m currently learning: JavaScript with node.js and am furthering my networking and security fundamentals on TryHackMe, including Wireshark and Nmap.
 
 ⚡Fun Fact: I can do a kickflip
 
 
 [Connect on LinkedIn](https://www.linkedin.com/in/shaun-mccrimmon)
+
+[My TryHackMe profile](https://tryhackme.com/p/jussh)
 <!--
 **shaun-mcc/shaun-mcc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
